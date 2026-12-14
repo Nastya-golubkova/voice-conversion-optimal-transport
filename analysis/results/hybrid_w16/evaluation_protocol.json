@@ -1,0 +1,26 @@
+{
+  "asr": "base",
+  "language": "en",
+  "beam_size": 5,
+  "temperature": 0,
+  "vad_filter": false,
+  "condition_on_previous_text": false,
+  "asr_device": "cpu",
+  "compute_type": "int8",
+  "environment": {
+    "python": "3.13.18",
+    "torch": "2.6.0+cu124",
+    "torchaudio": "2.6.0+cu124",
+    "numpy": "2.4.6",
+    "speechbrain": "1.0.3",
+    "huggingface-hub": "0.25.2",
+    "faster-whisper": "1.2.1",
+    "ctranslate2": "4.9.3",
+    "jiwer": "4.0.0",
+    "soundfile": "0.14.0"
+  },
+  "speaker_model": "speechbrain/spkrec-ecapa-voxceleb",
+  "code_sha256": "4e36c7af26a7e8b24681518f76a179e97f4b41237b1d23e1214cdc2efe0c2b7c",
+  "asr_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+  "speaker_revision": "0f99f2d0ebe89ac095bcc5903c4dd8f72b367286"
+}
