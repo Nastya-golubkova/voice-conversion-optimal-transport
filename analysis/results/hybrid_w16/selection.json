@@ -1,0 +1,12 @@
+{
+  "seed": 20261213,
+  "n_dev": 20,
+  "n_eval": 100,
+  "window": 16,
+  "asr": "base",
+  "dataset": "LibriSpeech/test-clean",
+  "duration": [
+    5,
+    10
+  ]
+}

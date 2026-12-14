@@ -1,0 +1,27 @@
+{
+  "experiment": "hybrid_w16, window=16, OT K=2",
+  "source_archive": {
+    "file": "pairing_results.zip",
+    "sha256": "72ea33575abcd5960e6f43fb08ab779385b61ab51d5a798649b68a05a15a17ed"
+  },
+  "source_notebook": {
+    "file": "hybrid_pairing_experiment.ipynb",
+    "sha256": "308a01d4a76a0dc1aeafb295fb96976e1a780c2056e0ec31e4ac870047c44a1f"
+  },
+  "note": "Copied completed experiment; no new audio inference performed for this import.",
+  "files": {
+    "summary.csv": "8fab1d6e3c40e520482d2e5ae76b284e9c33140639d455a2edbcec294e2d2986",
+    "paired_comparisons.csv": "4e21f12af8f85249dd4721637b09f7b7e3d81abe46ad8de243cd56a33d31f0f0",
+    "metrics.csv": "56391f2692429523652b61ad14e327faae4add344904d51620ebe788b0bbb7b8",
+    "diagnostics.csv": "5a1e264b1eb7bc9cd55c858533b91388e0fcb6ea615920aa4d20e96a298a8378",
+    "pairs.csv": "6935003bb66f0bfce2b196fae94c56e4bc3a081b28418d248ef141c5d71557b4",
+    "conversion_protocol.json": "a2dd4083efa24f8d9a49fbba8a24f10d540f1d7ecdb65fa07638800e0cefaa09",
+    "evaluation_protocol.json": "090388cc342e28503530cb404d898f61bed645d717655a5e10f95e94d4e9d5ec",
+    "selection.json": "34ac1b321c3fceb0bb26cf9c2de518c5a86139a800cd9d2ea7700babf9d23539",
+    "all_pairs.csv": "597727af94bdc818bebdb66eb65bf7e17e0e0a829cad6549edda09c7a20ab568",
+    "../../experiments/hybrid_w16_snapshot/pairing_ot.py": "77cd3534c33ceede15859d1b7d6ea1c5c6d76a506094167dcce586681dc029bb",
+    "../../experiments/hybrid_w16_snapshot/pairing_experiment.py": "4e36c7af26a7e8b24681518f76a179e97f4b41237b1d23e1214cdc2efe0c2b7c",
+    "../../experiments/hybrid_w16_snapshot/conversion_pairing_experiment.py": "e1961b65303b9ec45a046a66eecbd9bc519784c34b45388811090e1b25291c69",
+    "paired_changes.png": "4d13b890120bd4ddbf1e212ccc8a040c7cd9f41685286faba76a97a38a4626fb"
+  }
+}
