@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="220"><rect width="520" height="220" fill="white"/>
+<rect x="40" y="140.2" width="24" height="39.8" fill="#1f4e79"/>
+<rect x="76" y="135.0" width="24" height="45.0" fill="#1f4e79"/>
+<rect x="112" y="129.3" width="24" height="50.7" fill="#1f4e79"/>
+<rect x="148" y="123.0" width="24" height="57.0" fill="#1f4e79"/>
+<rect x="184" y="116.2" width="24" height="63.8" fill="#1f4e79"/>
+<rect x="220" y="82.7" width="24" height="97.3" fill="#1f4e79"/>
+<text x="40" y="16" font-size="13" fill="#1f4e79">mean ||x[t+1]-x[t]||</text>
+<text x="40" y="198" font-size="11">src</text>
+<text x="76" y="198" font-size="11">0.25</text>
+<text x="112" y="198" font-size="11">0.50</text>
+<text x="148" y="198" font-size="11">0.75</text>
+<text x="184" y="198" font-size="11">1</text>
+<text x="220" y="198" font-size="11">ref</text>
+<text x="280" y="16" font-size="13" fill="#548235">acf lag 1</text>
+<rect x="280" y="97.6" width="24" height="82.4" fill="#548235"/>
+<rect x="316" y="101.9" width="24" height="78.1" fill="#548235"/>
+<rect x="352" y="103.8" width="24" height="76.2" fill="#548235"/>
+<rect x="388" y="109.4" width="24" height="70.6" fill="#548235"/>
+<rect x="424" y="118.3" width="24" height="61.7" fill="#548235"/>
+<rect x="460" y="122.4" width="24" height="57.6" fill="#548235"/>
+</svg>

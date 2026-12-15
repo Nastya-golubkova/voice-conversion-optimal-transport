@@ -1,0 +1,10 @@
+{
+  "scores": {
+    "source_vs_source": 0.9660747051239014,
+    "target_same_speaker": 0.9812443256378174,
+    "target_different_speaker": 0.9002716541290283,
+    "source_vs_target": 0.8971426486968994
+  },
+  "passed": true,
+  "wavlm_missing": 0
+}

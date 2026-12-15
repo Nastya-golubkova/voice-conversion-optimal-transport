@@ -1,0 +1,24 @@
+{
+  "n_pairs": 1000,
+  "n_speakers": 40,
+  "utt_per_speaker": 5,
+  "targets_per_source": 5,
+  "duration_s": [
+    5,
+    10
+  ],
+  "vocoder": "prematch_g_02500000.pt",
+  "asr": "faster-whisper-base",
+  "sim": "speechbrain/spkrec-xvect-voxceleb cosine",
+  "wer": 0.06991970066107257,
+  "cer": 0.029638357163596404,
+  "sim_target": 0.9489081753492355,
+  "source_wer": 0.05634379488849875,
+  "source_cer": 0.022814670117295117,
+  "paper_mkl_k2": {
+    "wer": 0.08131,
+    "cer": 0.03846,
+    "sim": 0.94579,
+    "n_pairs": 7800
+  }
+}

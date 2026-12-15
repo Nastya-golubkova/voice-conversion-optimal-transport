@@ -1,0 +1,11 @@
+{
+  "model": "speechbrain/spkrec-xvect-voxceleb",
+  "embedding": "512-d TDNN x-vector, L2-normalized, no global-mean subtraction",
+  "scores": {
+    "source_vs_source": 0.9804435968399048,
+    "target_same_speaker": 0.9922308325767517,
+    "target_different_speaker": 0.9349138736724854,
+    "source_vs_target": 0.9180386066436768
+  },
+  "passed": true
+}

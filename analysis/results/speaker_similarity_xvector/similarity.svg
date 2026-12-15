@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="260"><rect width="680" height="260" fill="white"/>
+<polyline fill="none" stroke="#1f4e79" stroke-width="2" points="70.0,191.4 180.0,180.8 290.0,163.3 400.0,143.2 510.0,131.1"/>
+<polyline fill="none" stroke="#c45911" stroke-width="2" points="70.0,68.6 180.0,70.2 290.0,77.4 400.0,90.9 510.0,103.1"/>
+<text x="70" y="22" fill="#1f4e79" font-size="14">x-vector cosine to target</text>
+<text x="300" y="22" fill="#c45911" font-size="14">x-vector cosine to source</text>
+<text x="60.0" y="245" font-size="12">0.0</text>
+<text x="170.0" y="245" font-size="12">0.25</text>
+<text x="280.0" y="245" font-size="12">0.5</text>
+<text x="390.0" y="245" font-size="12">0.75</text>
+<text x="500.0" y="245" font-size="12">1.0</text>
+</svg>

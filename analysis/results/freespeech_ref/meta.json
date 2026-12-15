@@ -1,0 +1,17 @@
+{
+  "vedenina": {
+    "path": "/workspace-SR008.fs2/ayagolubkova/wmcore/audio/966b50838a9566345e5fc8305680d733.wav",
+    "text": "Я не слежу за тобой и не собираю твои личные данные. Моя задача — помочь тебе с вопросами и поддержать разговор.",
+    "hash": "92e43dd93ff0627145b20404e7b2f7bb"
+  },
+  "bikin": {
+    "path": "/workspace-SR008.fs2/ayagolubkova/self_knowledge/3b_v7_multi_turn_48khz_new_voices_880k/wavs_SR008.fs2_alsenderovich_llm-foundry-emlagutin_logs_checkpoints_3b-v7-48-khz-multiturn-updated-emilia-wo-new-data-for-classic-freespeeches_ep5_ba880000_converted_chp_topk_3_rp1.1/0f7f64a945c0ca474941b7ef362a2c9d.wav",
+    "text": "Ха, дипломатично ответил! Ну ладно, а если бы мог выбрать, за кого бы сыграл - за мага, воина или, может, вообще за злодея?",
+    "hash": "50cc42780f8ceba2239e815d2ead8a65"
+  },
+  "sheblanov": {
+    "path": "/workspace-SR008.fs2/ayagolubkova/self_knowledge/3b_v7_multi_turn_48khz_new_voices_with_she_freespeech_810k/wavs_SR008.fs2_alsenderovich_llm-foundry-emlagutin_logs_checkpoints_3b-v7-48-khz-multiturn-updated-emilia-wo-new-data-for-classic-freespeeches-with-she-freespeech_ep4_ba810000_converted_chp_topk_3_rp1.1/bbbc693bfba3535f9c005d2ad901dd33.wav",
+    "text": "Но взрослые всегда заняты... А ты правда всегда будешь со мной разговаривать? Даже когда мне страшно?",
+    "hash": "60a4be4439e6ab9ffdfdf7fd579bd740"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "n": 100,
+  "vocoder_input": "both checkpoints use config_v1_wavlm.json: (batch, frames, 1024), linear to 512, hop 320, 16 kHz, tanh output, no extra feature normalization",
+  "training_features": "not available for either checkpoint",
+  "summary": {
+    "original": {
+      "utmos": {
+        "mean": 3.716614544391632,
+        "median": 3.761698603630066
+      },
+      "wer": {
+        "mean": 0.06977183969228777,
+        "median": 0.05263157894736842
+      },
+      "cer": {
+        "mean": 0.01914552531666227,
+        "median": 0.009877085162423178
+      }
+    },
+    "raw_prematch": {
+      "utmos": {
+        "mean": 2.579436249732971,
+        "median": 2.5788153409957886
+      },
+      "wer": {
+        "mean": 0.07059939612245446,
+        "median": 0.059714795008912656
+      },
+      "cer": {
+        "mean": 0.015854954924496047,
+        "median": 0.011080417434008595
+      }
+    },
+    "raw_ordinary": {
+      "utmos": {
+        "mean": 3.2039392507076263,
+        "median": 3.260498285293579
+      },
+      "wer": {
+        "mean": 0.07000993262266865,
+        "median": 0.05173951828724353
+      },
+      "cer": {
+        "mean": 0.01608137665777047,
+        "median": 0.00980392156862745
+      }
+    },
+    "mkl_prematch": {
+      "utmos": {
+        "mean": 2.4760081243515013,
+        "median": 2.5072433948516846
+      },
+      "wer": {
+        "mean": 0.06606410730570567,
+        "median": 0.05334281650071124
+      },
+      "cer": {
+        "mean": 0.013548093835342773,
+        "median": 0.010512937405887797
+      }
+    },
+    "mkl_ordinary": {
+      "utmos": {
+        "mean": 2.3934615302085875,
+        "median": 2.371562123298645
+      },
+      "wer": {
+        "mean": 0.06529749806853843,
+        "median": 0.05173951828724353
+      },
+      "cer": {
+        "mean": 0.014938832053123394,
+        "median": 0.008924563673329285
+      }
+    }
+  },
+  "features": {
+    "rel_l2": {
+      "mean": 0.26152678353067715,
+      "median": 0.2542456398096516
+    },
+    "src_frame_norm_mean": {
+      "mean": 103.94298931514486,
+      "median": 104.01354812817797
+    },
+    "mkl_frame_norm_mean": {
+      "mean": 104.4262994785157,
+      "median": 104.49238600849286
+    },
+    "ref_frame_norm_mean": {
+      "mean": 104.5695768360427,
+      "median": 104.6413647951364
+    },
+    "src_dim_std_mean": {
+      "mean": 2.400001586472266,
+      "median": 2.410662266483916
+    },
+    "mkl_dim_std_mean": {
+      "mean": 2.4557993672411143,
+      "median": 2.465397636134953
+    },
+    "ref_dim_std_mean": {
+      "mean": 2.455780309807427,
+      "median": 2.465402316105874
+    },
+    "mean_abs_shift": {
+      "mean": 0.5359602184464793,
+      "median": 0.5344853808512198
+    },
+    "nn_mkl_to_ref_mean": {
+      "mean": 77.16225469335598,
+      "median": 76.48782704273677
+    },
+    "nn_mkl_to_ref_median": {
+      "mean": 77.75453146724048,
+      "median": 77.37396725858733
+    },
+    "nn_mkl_to_src_mean": {
+      "mean": 27.231893543694977,
+      "median": 26.430223482558937
+    },
+    "nn_mkl_to_src_median": {
+      "mean": 27.12217475002516,
+      "median": 26.290142730957758
+    }
+  }
+}

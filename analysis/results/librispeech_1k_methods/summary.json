@@ -1,0 +1,75 @@
+[
+  {
+    "scheme": "variance",
+    "n": 1000,
+    "wer": 0.06991970066107257,
+    "cer": 0.029638357163596404,
+    "sim": 0.9489081753492355
+  },
+  {
+    "scheme": "corr_source",
+    "n": 1000,
+    "wer": 0.07255289496210929,
+    "cer": 0.03084204226849033,
+    "sim": 0.949199778497219,
+    "delta_wer_vs_variance": 0.002633194301036719,
+    "delta_sim_vs_variance": 0.000291603147983551,
+    "wer_wins_vs_variance": 73,
+    "wer_losses_vs_variance": 97
+  },
+  {
+    "scheme": "corr_target",
+    "n": 1000,
+    "wer": 0.06933345541366398,
+    "cer": 0.028988919498504028,
+    "sim": 0.949719323515892,
+    "delta_wer_vs_variance": -0.0005862452474085835,
+    "delta_sim_vs_variance": 0.0008111481666564942,
+    "wer_wins_vs_variance": 82,
+    "wer_losses_vs_variance": 77
+  },
+  {
+    "scheme": "fixed_k8",
+    "n": 1000,
+    "wer": 0.07170820423473173,
+    "cer": 0.030596664290417293,
+    "sim": 0.9517354338169098,
+    "delta_wer_vs_variance": 0.0017885035736591658,
+    "delta_sim_vs_variance": 0.0028272584676742553,
+    "wer_wins_vs_variance": 85,
+    "wer_losses_vs_variance": 107
+  },
+  {
+    "scheme": "adaptive_k8",
+    "n": 1000,
+    "wer": 0.07192781153904301,
+    "cer": 0.030867586126005143,
+    "sim": 0.9513745781779289,
+    "delta_wer_vs_variance": 0.0020081108779704264,
+    "delta_sim_vs_variance": 0.00246640282869339,
+    "wer_wins_vs_variance": 84,
+    "wer_losses_vs_variance": 112
+  },
+  {
+    "scheme": "adaptive_k8_target",
+    "n": 1000,
+    "wer": 0.07150799375667491,
+    "cer": 0.030282753885457765,
+    "sim": 0.9527737728357315,
+    "delta_wer_vs_variance": 0.0015882930956023387,
+    "delta_sim_vs_variance": 0.0038655974864959717,
+    "wer_wins_vs_variance": 90,
+    "wer_losses_vs_variance": 94
+  },
+  {
+    "scheme": "hybrid_w16",
+    "n": 1000,
+    "wer": 0.06946201865726814,
+    "cer": 0.029798888581624945,
+    "sim": 0.9490588097572327,
+    "delta_wer_vs_variance": -0.00045768200380443127,
+    "delta_sim_vs_variance": 0.00015063440799713135,
+    "wer_wins_vs_variance": 76,
+    "wer_losses_vs_variance": 64
+  }
+]
