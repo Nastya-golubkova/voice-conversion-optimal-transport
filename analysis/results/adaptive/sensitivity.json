@@ -1,0 +1,22 @@
+[
+  {
+    "scheme": "variance",
+    "rel_rms_mean": 6.603516430914169e-05,
+    "rel_rms_std": 1.0653967393759654e-05
+  },
+  {
+    "scheme": "fixed_k8",
+    "rel_rms_mean": 0.0002224514037152403,
+    "rel_rms_std": 3.8487243528736625e-05
+  },
+  {
+    "scheme": "adaptive_k8_t0.2",
+    "rel_rms_mean": 0.00021763260701845866,
+    "rel_rms_std": 3.930716212013713e-05
+  },
+  {
+    "scheme": "single_k8_t0.2_s0.1",
+    "rel_rms_mean": 0.00021763260701845866,
+    "rel_rms_std": 3.930716212013713e-05
+  }
+]

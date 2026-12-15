@@ -1,0 +1,582 @@
+{
+  "summary": [
+    {
+      "scheme": "variance",
+      "n": 20,
+      "sim_to_ref": {
+        "mean": 0.9488373756408691,
+        "std": 0.009278563315646401
+      },
+      "sim_to_src": {
+        "mean": 0.9513810038566589,
+        "std": 0.014057336647170364
+      }
+    },
+    {
+      "scheme": "corr_source",
+      "n": 20,
+      "sim_to_ref": {
+        "mean": 0.9486165553331375,
+        "std": 0.009247685980023158
+      },
+      "sim_to_src": {
+        "mean": 0.9503489136695862,
+        "std": 0.014301510486983837
+      }
+    },
+    {
+      "scheme": "corr_target",
+      "n": 20,
+      "sim_to_ref": {
+        "mean": 0.94937824010849,
+        "std": 0.008870991513769499
+      },
+      "sim_to_src": {
+        "mean": 0.951636666059494,
+        "std": 0.013849714772641622
+      }
+    }
+  ],
+  "rows": [
+    {
+      "tag": "r000",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "variance",
+      "sim_to_ref": 0.949162483215332,
+      "sim_to_src": 0.9585449695587158,
+      "src_ref_sim": 0.9264772534370422,
+      "seconds": 29.98
+    },
+    {
+      "tag": "r000",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "corr_source",
+      "sim_to_ref": 0.9486639499664307,
+      "sim_to_src": 0.9569629430770874,
+      "src_ref_sim": 0.9264772534370422,
+      "seconds": 29.98
+    },
+    {
+      "tag": "r000",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "corr_target",
+      "sim_to_ref": 0.9501725435256958,
+      "sim_to_src": 0.9591807126998901,
+      "src_ref_sim": 0.9264772534370422,
+      "seconds": 29.98
+    },
+    {
+      "tag": "r001",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "variance",
+      "sim_to_ref": 0.9381749629974365,
+      "sim_to_src": 0.9514777064323425,
+      "src_ref_sim": 0.9132483005523682,
+      "seconds": 23.02
+    },
+    {
+      "tag": "r001",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "corr_source",
+      "sim_to_ref": 0.9372509717941284,
+      "sim_to_src": 0.9491457939147949,
+      "src_ref_sim": 0.9132483005523682,
+      "seconds": 23.02
+    },
+    {
+      "tag": "r001",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "corr_target",
+      "sim_to_ref": 0.938538670539856,
+      "sim_to_src": 0.9504730105400085,
+      "src_ref_sim": 0.9132483005523682,
+      "seconds": 23.02
+    },
+    {
+      "tag": "r002",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "variance",
+      "sim_to_ref": 0.9444320201873779,
+      "sim_to_src": 0.9216972589492798,
+      "src_ref_sim": 0.888012707233429,
+      "seconds": 23.9
+    },
+    {
+      "tag": "r002",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "corr_source",
+      "sim_to_ref": 0.9437465071678162,
+      "sim_to_src": 0.9203062653541565,
+      "src_ref_sim": 0.888012707233429,
+      "seconds": 23.9
+    },
+    {
+      "tag": "r002",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "corr_target",
+      "sim_to_ref": 0.9457459449768066,
+      "sim_to_src": 0.9229978919029236,
+      "src_ref_sim": 0.888012707233429,
+      "seconds": 23.9
+    },
+    {
+      "tag": "r003",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "variance",
+      "sim_to_ref": 0.9654970169067383,
+      "sim_to_src": 0.9632932543754578,
+      "src_ref_sim": 0.951722264289856,
+      "seconds": 12.14
+    },
+    {
+      "tag": "r003",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "corr_source",
+      "sim_to_ref": 0.965286374092102,
+      "sim_to_src": 0.9626443386077881,
+      "src_ref_sim": 0.951722264289856,
+      "seconds": 12.14
+    },
+    {
+      "tag": "r003",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "corr_target",
+      "sim_to_ref": 0.9656864404678345,
+      "sim_to_src": 0.9629992842674255,
+      "src_ref_sim": 0.951722264289856,
+      "seconds": 12.14
+    },
+    {
+      "tag": "r004",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "variance",
+      "sim_to_ref": 0.9612141847610474,
+      "sim_to_src": 0.9691731929779053,
+      "src_ref_sim": 0.9454309940338135,
+      "seconds": 22.38
+    },
+    {
+      "tag": "r004",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "corr_source",
+      "sim_to_ref": 0.9615906476974487,
+      "sim_to_src": 0.9685525894165039,
+      "src_ref_sim": 0.9454309940338135,
+      "seconds": 22.38
+    },
+    {
+      "tag": "r004",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "corr_target",
+      "sim_to_ref": 0.961421012878418,
+      "sim_to_src": 0.9687232971191406,
+      "src_ref_sim": 0.9454309940338135,
+      "seconds": 22.38
+    },
+    {
+      "tag": "r005",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "variance",
+      "sim_to_ref": 0.9514504671096802,
+      "sim_to_src": 0.9504902958869934,
+      "src_ref_sim": 0.9295501112937927,
+      "seconds": 19.34
+    },
+    {
+      "tag": "r005",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "corr_source",
+      "sim_to_ref": 0.9503401517868042,
+      "sim_to_src": 0.9490774273872375,
+      "src_ref_sim": 0.9295501112937927,
+      "seconds": 19.34
+    },
+    {
+      "tag": "r005",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "corr_target",
+      "sim_to_ref": 0.9504740238189697,
+      "sim_to_src": 0.950119137763977,
+      "src_ref_sim": 0.9295501112937927,
+      "seconds": 19.34
+    },
+    {
+      "tag": "r006",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "variance",
+      "sim_to_ref": 0.954738974571228,
+      "sim_to_src": 0.9474669694900513,
+      "src_ref_sim": 0.9295759201049805,
+      "seconds": 28.06
+    },
+    {
+      "tag": "r006",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "corr_source",
+      "sim_to_ref": 0.9553806185722351,
+      "sim_to_src": 0.9478296041488647,
+      "src_ref_sim": 0.9295759201049805,
+      "seconds": 28.06
+    },
+    {
+      "tag": "r006",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "corr_target",
+      "sim_to_ref": 0.9560688138008118,
+      "sim_to_src": 0.9491985440254211,
+      "src_ref_sim": 0.9295759201049805,
+      "seconds": 28.06
+    },
+    {
+      "tag": "r007",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "variance",
+      "sim_to_ref": 0.9377063512802124,
+      "sim_to_src": 0.9444725513458252,
+      "src_ref_sim": 0.9091095924377441,
+      "seconds": 23.82
+    },
+    {
+      "tag": "r007",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "corr_source",
+      "sim_to_ref": 0.9380051493644714,
+      "sim_to_src": 0.9433832168579102,
+      "src_ref_sim": 0.9091095924377441,
+      "seconds": 23.82
+    },
+    {
+      "tag": "r007",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "corr_target",
+      "sim_to_ref": 0.9410570859909058,
+      "sim_to_src": 0.9452736973762512,
+      "src_ref_sim": 0.9091095924377441,
+      "seconds": 23.82
+    },
+    {
+      "tag": "r008",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "variance",
+      "sim_to_ref": 0.9474748373031616,
+      "sim_to_src": 0.9418159127235413,
+      "src_ref_sim": 0.9046737551689148,
+      "seconds": 13.02
+    },
+    {
+      "tag": "r008",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "corr_source",
+      "sim_to_ref": 0.9459575414657593,
+      "sim_to_src": 0.9416910409927368,
+      "src_ref_sim": 0.9046737551689148,
+      "seconds": 13.02
+    },
+    {
+      "tag": "r008",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "corr_target",
+      "sim_to_ref": 0.9470773935317993,
+      "sim_to_src": 0.9424400329589844,
+      "src_ref_sim": 0.9046737551689148,
+      "seconds": 13.02
+    },
+    {
+      "tag": "r009",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "variance",
+      "sim_to_ref": 0.9406652450561523,
+      "sim_to_src": 0.9389573335647583,
+      "src_ref_sim": 0.9086814522743225,
+      "seconds": 24.3
+    },
+    {
+      "tag": "r009",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "corr_source",
+      "sim_to_ref": 0.9417744278907776,
+      "sim_to_src": 0.9379468560218811,
+      "src_ref_sim": 0.9086814522743225,
+      "seconds": 24.3
+    },
+    {
+      "tag": "r009",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "corr_target",
+      "sim_to_ref": 0.9440101981163025,
+      "sim_to_src": 0.9400225877761841,
+      "src_ref_sim": 0.9086814522743225,
+      "seconds": 24.3
+    },
+    {
+      "tag": "r010",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "variance",
+      "sim_to_ref": 0.9589983224868774,
+      "sim_to_src": 0.9714867472648621,
+      "src_ref_sim": 0.9380218982696533,
+      "seconds": 36.22
+    },
+    {
+      "tag": "r010",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "corr_source",
+      "sim_to_ref": 0.9590909481048584,
+      "sim_to_src": 0.9712828993797302,
+      "src_ref_sim": 0.9380218982696533,
+      "seconds": 36.22
+    },
+    {
+      "tag": "r010",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "corr_target",
+      "sim_to_ref": 0.9582765102386475,
+      "sim_to_src": 0.9717365503311157,
+      "src_ref_sim": 0.9380218982696533,
+      "seconds": 36.22
+    },
+    {
+      "tag": "r011",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "variance",
+      "sim_to_ref": 0.9372432231903076,
+      "sim_to_src": 0.9341913461685181,
+      "src_ref_sim": 0.8900207281112671,
+      "seconds": 20.46
+    },
+    {
+      "tag": "r011",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "corr_source",
+      "sim_to_ref": 0.9364322423934937,
+      "sim_to_src": 0.9340725541114807,
+      "src_ref_sim": 0.8900207281112671,
+      "seconds": 20.46
+    },
+    {
+      "tag": "r011",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "corr_target",
+      "sim_to_ref": 0.9376041889190674,
+      "sim_to_src": 0.9346686601638794,
+      "src_ref_sim": 0.8900207281112671,
+      "seconds": 20.46
+    },
+    {
+      "tag": "r012",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "variance",
+      "sim_to_ref": 0.964550793170929,
+      "sim_to_src": 0.9784990549087524,
+      "src_ref_sim": 0.9567053914070129,
+      "seconds": 12.54
+    },
+    {
+      "tag": "r012",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "corr_source",
+      "sim_to_ref": 0.9637786746025085,
+      "sim_to_src": 0.9780131578445435,
+      "src_ref_sim": 0.9567053914070129,
+      "seconds": 12.54
+    },
+    {
+      "tag": "r012",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "corr_target",
+      "sim_to_ref": 0.9641661643981934,
+      "sim_to_src": 0.9781899452209473,
+      "src_ref_sim": 0.9567053914070129,
+      "seconds": 12.54
+    },
+    {
+      "tag": "r013",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "variance",
+      "sim_to_ref": 0.9360953569412231,
+      "sim_to_src": 0.9555654525756836,
+      "src_ref_sim": 0.9058034420013428,
+      "seconds": 26.86
+    },
+    {
+      "tag": "r013",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "corr_source",
+      "sim_to_ref": 0.9354571104049683,
+      "sim_to_src": 0.9548057317733765,
+      "src_ref_sim": 0.9058034420013428,
+      "seconds": 26.86
+    },
+    {
+      "tag": "r013",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "corr_target",
+      "sim_to_ref": 0.9359080791473389,
+      "sim_to_src": 0.9561493992805481,
+      "src_ref_sim": 0.9058034420013428,
+      "seconds": 26.86
+    },
+    {
+      "tag": "r014",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "variance",
+      "sim_to_ref": 0.9489485621452332,
+      "sim_to_src": 0.9506188035011292,
+      "src_ref_sim": 0.9241554737091064,
+      "seconds": 23.5
+    },
+    {
+      "tag": "r014",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "corr_source",
+      "sim_to_ref": 0.9485817551612854,
+      "sim_to_src": 0.9493607878684998,
+      "src_ref_sim": 0.9241554737091064,
+      "seconds": 23.5
+    },
+    {
+      "tag": "r014",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "corr_target",
+      "sim_to_ref": 0.949439287185669,
+      "sim_to_src": 0.9511906504631042,
+      "src_ref_sim": 0.9241554737091064,
+      "seconds": 23.5
+    },
+    {
+      "tag": "r015",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "variance",
+      "sim_to_ref": 0.9451255202293396,
+      "sim_to_src": 0.9521305561065674,
+      "src_ref_sim": 0.9122430086135864,
+      "seconds": 13.58
+    },
+    {
+      "tag": "r015",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "corr_source",
+      "sim_to_ref": 0.9465081095695496,
+      "sim_to_src": 0.9503062963485718,
+      "src_ref_sim": 0.9122430086135864,
+      "seconds": 13.58
+    },
+    {
+      "tag": "r015",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "corr_target",
+      "sim_to_ref": 0.9471310973167419,
+      "sim_to_src": 0.9518972635269165,
+      "src_ref_sim": 0.9122430086135864,
+      "seconds": 13.58
+    },
+    {
+      "tag": "r016",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "variance",
+      "sim_to_ref": 0.9522405862808228,
+      "sim_to_src": 0.9603785276412964,
+      "src_ref_sim": 0.9191709756851196,
+      "seconds": 22.86
+    },
+    {
+      "tag": "r016",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "corr_source",
+      "sim_to_ref": 0.9517138600349426,
+      "sim_to_src": 0.9594542980194092,
+      "src_ref_sim": 0.9191709756851196,
+      "seconds": 22.86
+    },
+    {
+      "tag": "r016",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "corr_target",
+      "sim_to_ref": 0.9517613649368286,
+      "sim_to_src": 0.9602576494216919,
+      "src_ref_sim": 0.9191709756851196,
+      "seconds": 22.86
+    },
+    {
+      "tag": "r017",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "variance",
+      "sim_to_ref": 0.9497975707054138,
+      "sim_to_src": 0.958808958530426,
+      "src_ref_sim": 0.9264177083969116,
+      "seconds": 23.74
+    },
+    {
+      "tag": "r017",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "corr_source",
+      "sim_to_ref": 0.9493919610977173,
+      "sim_to_src": 0.9587215185165405,
+      "src_ref_sim": 0.9264177083969116,
+      "seconds": 23.74
+    },
+    {
+      "tag": "r017",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "corr_target",
+      "sim_to_ref": 0.9505009055137634,
+      "sim_to_src": 0.960274875164032,
+      "src_ref_sim": 0.9264177083969116,
+      "seconds": 23.74
+    },
+    {
+      "tag": "r024",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "variance",
+      "sim_to_ref": 0.9554049968719482,
+      "sim_to_src": 0.9300292730331421,
+      "src_ref_sim": 0.9152789115905762,
+      "seconds": 26.22
+    },
+    {
+      "tag": "r024",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "corr_source",
+      "sim_to_ref": 0.9546669721603394,
+      "sim_to_src": 0.9278717637062073,
+      "src_ref_sim": 0.9152789115905762,
+      "seconds": 26.22
+    },
+    {
+      "tag": "r024",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "corr_target",
+      "sim_to_ref": 0.9550440311431885,
+      "sim_to_src": 0.9294289350509644,
+      "src_ref_sim": 0.9152789115905762,
+      "seconds": 26.22
+    },
+    {
+      "tag": "r027",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "variance",
+      "sim_to_ref": 0.9378260374069214,
+      "sim_to_src": 0.9485219120979309,
+      "src_ref_sim": 0.8973610401153564,
+      "seconds": 17.02
+    },
+    {
+      "tag": "r027",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "corr_source",
+      "sim_to_ref": 0.9387131333351135,
+      "sim_to_src": 0.9455491900444031,
+      "src_ref_sim": 0.8973610401153564,
+      "seconds": 17.02
+    },
+    {
+      "tag": "r027",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "corr_target",
+      "sim_to_ref": 0.9374810457229614,
+      "sim_to_src": 0.9475111961364746,
+      "src_ref_sim": 0.8973610401153564,
+      "seconds": 17.02
+    }
+  ]
+}

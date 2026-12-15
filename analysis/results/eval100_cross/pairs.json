@@ -1,0 +1,702 @@
+[
+  {
+    "tag": "r000",
+    "ref_tag": "r003",
+    "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+    "src_index": 0,
+    "ref_index": 3
+  },
+  {
+    "tag": "r003",
+    "ref_tag": "r011",
+    "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+    "src_index": 3,
+    "ref_index": 11
+  },
+  {
+    "tag": "r011",
+    "ref_tag": "r015",
+    "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+    "src_index": 11,
+    "ref_index": 15
+  },
+  {
+    "tag": "r015",
+    "ref_tag": "r017",
+    "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+    "src_index": 15,
+    "ref_index": 17
+  },
+  {
+    "tag": "r017",
+    "ref_tag": "r020",
+    "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+    "src_index": 17,
+    "ref_index": 20
+  },
+  {
+    "tag": "r020",
+    "ref_tag": "r022",
+    "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+    "src_index": 20,
+    "ref_index": 22
+  },
+  {
+    "tag": "r022",
+    "ref_tag": "r025",
+    "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+    "src_index": 22,
+    "ref_index": 25
+  },
+  {
+    "tag": "r025",
+    "ref_tag": "r031",
+    "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+    "src_index": 25,
+    "ref_index": 31
+  },
+  {
+    "tag": "r031",
+    "ref_tag": "r037",
+    "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+    "src_index": 31,
+    "ref_index": 37
+  },
+  {
+    "tag": "r037",
+    "ref_tag": "r051",
+    "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+    "src_index": 37,
+    "ref_index": 51
+  },
+  {
+    "tag": "r051",
+    "ref_tag": "r053",
+    "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+    "src_index": 51,
+    "ref_index": 53
+  },
+  {
+    "tag": "r053",
+    "ref_tag": "r054",
+    "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+    "src_index": 53,
+    "ref_index": 54
+  },
+  {
+    "tag": "r054",
+    "ref_tag": "r055",
+    "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+    "src_index": 54,
+    "ref_index": 55
+  },
+  {
+    "tag": "r055",
+    "ref_tag": "r063",
+    "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+    "src_index": 55,
+    "ref_index": 63
+  },
+  {
+    "tag": "r063",
+    "ref_tag": "r070",
+    "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+    "src_index": 63,
+    "ref_index": 70
+  },
+  {
+    "tag": "r070",
+    "ref_tag": "r071",
+    "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+    "src_index": 70,
+    "ref_index": 71
+  },
+  {
+    "tag": "r071",
+    "ref_tag": "r078",
+    "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+    "src_index": 71,
+    "ref_index": 78
+  },
+  {
+    "tag": "r078",
+    "ref_tag": "r079",
+    "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+    "src_index": 78,
+    "ref_index": 79
+  },
+  {
+    "tag": "r079",
+    "ref_tag": "r080",
+    "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+    "src_index": 79,
+    "ref_index": 80
+  },
+  {
+    "tag": "r080",
+    "ref_tag": "r082",
+    "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+    "src_index": 80,
+    "ref_index": 82
+  },
+  {
+    "tag": "r082",
+    "ref_tag": "r088",
+    "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+    "src_index": 82,
+    "ref_index": 88
+  },
+  {
+    "tag": "r088",
+    "ref_tag": "r000",
+    "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+    "src_index": 88,
+    "ref_index": 0
+  },
+  {
+    "tag": "r001",
+    "ref_tag": "r002",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 1,
+    "ref_index": 2
+  },
+  {
+    "tag": "r002",
+    "ref_tag": "r006",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 2,
+    "ref_index": 6
+  },
+  {
+    "tag": "r006",
+    "ref_tag": "r007",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 6,
+    "ref_index": 7
+  },
+  {
+    "tag": "r007",
+    "ref_tag": "r014",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 7,
+    "ref_index": 14
+  },
+  {
+    "tag": "r014",
+    "ref_tag": "r018",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 14,
+    "ref_index": 18
+  },
+  {
+    "tag": "r018",
+    "ref_tag": "r021",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 18,
+    "ref_index": 21
+  },
+  {
+    "tag": "r021",
+    "ref_tag": "r023",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 21,
+    "ref_index": 23
+  },
+  {
+    "tag": "r023",
+    "ref_tag": "r026",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 23,
+    "ref_index": 26
+  },
+  {
+    "tag": "r026",
+    "ref_tag": "r028",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 26,
+    "ref_index": 28
+  },
+  {
+    "tag": "r028",
+    "ref_tag": "r029",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 28,
+    "ref_index": 29
+  },
+  {
+    "tag": "r029",
+    "ref_tag": "r030",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 29,
+    "ref_index": 30
+  },
+  {
+    "tag": "r030",
+    "ref_tag": "r032",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 30,
+    "ref_index": 32
+  },
+  {
+    "tag": "r032",
+    "ref_tag": "r034",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 32,
+    "ref_index": 34
+  },
+  {
+    "tag": "r034",
+    "ref_tag": "r035",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 34,
+    "ref_index": 35
+  },
+  {
+    "tag": "r035",
+    "ref_tag": "r036",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 35,
+    "ref_index": 36
+  },
+  {
+    "tag": "r036",
+    "ref_tag": "r038",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 36,
+    "ref_index": 38
+  },
+  {
+    "tag": "r038",
+    "ref_tag": "r039",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 38,
+    "ref_index": 39
+  },
+  {
+    "tag": "r039",
+    "ref_tag": "r043",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 39,
+    "ref_index": 43
+  },
+  {
+    "tag": "r043",
+    "ref_tag": "r047",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 43,
+    "ref_index": 47
+  },
+  {
+    "tag": "r047",
+    "ref_tag": "r048",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 47,
+    "ref_index": 48
+  },
+  {
+    "tag": "r048",
+    "ref_tag": "r052",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 48,
+    "ref_index": 52
+  },
+  {
+    "tag": "r052",
+    "ref_tag": "r058",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 52,
+    "ref_index": 58
+  },
+  {
+    "tag": "r058",
+    "ref_tag": "r059",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 58,
+    "ref_index": 59
+  },
+  {
+    "tag": "r059",
+    "ref_tag": "r060",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 59,
+    "ref_index": 60
+  },
+  {
+    "tag": "r060",
+    "ref_tag": "r067",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 60,
+    "ref_index": 67
+  },
+  {
+    "tag": "r067",
+    "ref_tag": "r068",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 67,
+    "ref_index": 68
+  },
+  {
+    "tag": "r068",
+    "ref_tag": "r069",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 68,
+    "ref_index": 69
+  },
+  {
+    "tag": "r069",
+    "ref_tag": "r072",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 69,
+    "ref_index": 72
+  },
+  {
+    "tag": "r072",
+    "ref_tag": "r073",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 72,
+    "ref_index": 73
+  },
+  {
+    "tag": "r073",
+    "ref_tag": "r074",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 73,
+    "ref_index": 74
+  },
+  {
+    "tag": "r074",
+    "ref_tag": "r081",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 74,
+    "ref_index": 81
+  },
+  {
+    "tag": "r081",
+    "ref_tag": "r083",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 81,
+    "ref_index": 83
+  },
+  {
+    "tag": "r083",
+    "ref_tag": "r085",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 83,
+    "ref_index": 85
+  },
+  {
+    "tag": "r085",
+    "ref_tag": "r086",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 85,
+    "ref_index": 86
+  },
+  {
+    "tag": "r086",
+    "ref_tag": "r089",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 86,
+    "ref_index": 89
+  },
+  {
+    "tag": "r089",
+    "ref_tag": "r091",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 89,
+    "ref_index": 91
+  },
+  {
+    "tag": "r091",
+    "ref_tag": "r093",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 91,
+    "ref_index": 93
+  },
+  {
+    "tag": "r093",
+    "ref_tag": "r095",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 93,
+    "ref_index": 95
+  },
+  {
+    "tag": "r095",
+    "ref_tag": "r096",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 95,
+    "ref_index": 96
+  },
+  {
+    "tag": "r096",
+    "ref_tag": "r099",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 96,
+    "ref_index": 99
+  },
+  {
+    "tag": "r099",
+    "ref_tag": "r001",
+    "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+    "src_index": 99,
+    "ref_index": 1
+  },
+  {
+    "tag": "r004",
+    "ref_tag": "r010",
+    "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+    "src_index": 4,
+    "ref_index": 10
+  },
+  {
+    "tag": "r010",
+    "ref_tag": "r012",
+    "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+    "src_index": 10,
+    "ref_index": 12
+  },
+  {
+    "tag": "r012",
+    "ref_tag": "r013",
+    "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+    "src_index": 12,
+    "ref_index": 13
+  },
+  {
+    "tag": "r013",
+    "ref_tag": "r016",
+    "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+    "src_index": 13,
+    "ref_index": 16
+  },
+  {
+    "tag": "r016",
+    "ref_tag": "r019",
+    "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+    "src_index": 16,
+    "ref_index": 19
+  },
+  {
+    "tag": "r019",
+    "ref_tag": "r033",
+    "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+    "src_index": 19,
+    "ref_index": 33
+  },
+  {
+    "tag": "r033",
+    "ref_tag": "r040",
+    "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+    "src_index": 33,
+    "ref_index": 40
+  },
+  {
+    "tag": "r040",
+    "ref_tag": "r041",
+    "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+    "src_index": 40,
+    "ref_index": 41
+  },
+  {
+    "tag": "r041",
+    "ref_tag": "r044",
+    "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+    "src_index": 41,
+    "ref_index": 44
+  },
+  {
+    "tag": "r044",
+    "ref_tag": "r045",
+    "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+    "src_index": 44,
+    "ref_index": 45
+  },
+  {
+    "tag": "r045",
+    "ref_tag": "r056",
+    "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+    "src_index": 45,
+    "ref_index": 56
+  },
+  {
+    "tag": "r056",
+    "ref_tag": "r061",
+    "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+    "src_index": 56,
+    "ref_index": 61
+  },
+  {
+    "tag": "r061",
+    "ref_tag": "r062",
+    "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+    "src_index": 61,
+    "ref_index": 62
+  },
+  {
+    "tag": "r062",
+    "ref_tag": "r077",
+    "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+    "src_index": 62,
+    "ref_index": 77
+  },
+  {
+    "tag": "r077",
+    "ref_tag": "r090",
+    "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+    "src_index": 77,
+    "ref_index": 90
+  },
+  {
+    "tag": "r090",
+    "ref_tag": "r092",
+    "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+    "src_index": 90,
+    "ref_index": 92
+  },
+  {
+    "tag": "r092",
+    "ref_tag": "r004",
+    "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+    "src_index": 92,
+    "ref_index": 4
+  },
+  {
+    "tag": "r005",
+    "ref_tag": "r008",
+    "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+    "src_index": 5,
+    "ref_index": 8
+  },
+  {
+    "tag": "r008",
+    "ref_tag": "r009",
+    "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+    "src_index": 8,
+    "ref_index": 9
+  },
+  {
+    "tag": "r009",
+    "ref_tag": "r024",
+    "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+    "src_index": 9,
+    "ref_index": 24
+  },
+  {
+    "tag": "r024",
+    "ref_tag": "r027",
+    "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+    "src_index": 24,
+    "ref_index": 27
+  },
+  {
+    "tag": "r027",
+    "ref_tag": "r042",
+    "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+    "src_index": 27,
+    "ref_index": 42
+  },
+  {
+    "tag": "r042",
+    "ref_tag": "r046",
+    "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+    "src_index": 42,
+    "ref_index": 46
+  },
+  {
+    "tag": "r046",
+    "ref_tag": "r049",
+    "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+    "src_index": 46,
+    "ref_index": 49
+  },
+  {
+    "tag": "r049",
+    "ref_tag": "r050",
+    "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+    "src_index": 49,
+    "ref_index": 50
+  },
+  {
+    "tag": "r050",
+    "ref_tag": "r057",
+    "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+    "src_index": 50,
+    "ref_index": 57
+  },
+  {
+    "tag": "r057",
+    "ref_tag": "r064",
+    "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+    "src_index": 57,
+    "ref_index": 64
+  },
+  {
+    "tag": "r064",
+    "ref_tag": "r065",
+    "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+    "src_index": 64,
+    "ref_index": 65
+  },
+  {
+    "tag": "r065",
+    "ref_tag": "r066",
+    "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+    "src_index": 65,
+    "ref_index": 66
+  },
+  {
+    "tag": "r066",
+    "ref_tag": "r075",
+    "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+    "src_index": 66,
+    "ref_index": 75
+  },
+  {
+    "tag": "r075",
+    "ref_tag": "r076",
+    "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+    "src_index": 75,
+    "ref_index": 76
+  },
+  {
+    "tag": "r076",
+    "ref_tag": "r084",
+    "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+    "src_index": 76,
+    "ref_index": 84
+  },
+  {
+    "tag": "r084",
+    "ref_tag": "r087",
+    "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+    "src_index": 84,
+    "ref_index": 87
+  },
+  {
+    "tag": "r087",
+    "ref_tag": "r094",
+    "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+    "src_index": 87,
+    "ref_index": 94
+  },
+  {
+    "tag": "r094",
+    "ref_tag": "r097",
+    "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+    "src_index": 94,
+    "ref_index": 97
+  },
+  {
+    "tag": "r097",
+    "ref_tag": "r098",
+    "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+    "src_index": 97,
+    "ref_index": 98
+  },
+  {
+    "tag": "r098",
+    "ref_tag": "r005",
+    "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+    "src_index": 98,
+    "ref_index": 5
+  }
+]

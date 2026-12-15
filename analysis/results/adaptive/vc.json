@@ -1,0 +1,810 @@
+{
+  "summary": [
+    {
+      "scheme": "variance",
+      "n": 16,
+      "wer": {
+        "mean": 0.06434923002131554,
+        "std": 0.06117166756050112
+      },
+      "cer": {
+        "mean": 0.022384361528840623,
+        "std": 0.047526091294810335
+      },
+      "utmos": {
+        "mean": 2.5047629848122597,
+        "std": 0.26062378227094146
+      }
+    },
+    {
+      "scheme": "fixed_k8",
+      "n": 16,
+      "wer": {
+        "mean": 0.05715558634030252,
+        "std": 0.04420048429056306
+      },
+      "delta_wer": {
+        "mean": -0.007193643681013022,
+        "median": 0.0,
+        "std": 0.034324116776777484,
+        "n_better": 4,
+        "n_tie": 11
+      },
+      "cer": {
+        "mean": 0.011514790524450058,
+        "std": 0.009427629570628307
+      },
+      "delta_cer": {
+        "mean": -0.010869571004390564,
+        "median": 0.0,
+        "std": 0.04562870570638328,
+        "n_better": 3,
+        "n_tie": 12
+      },
+      "utmos": {
+        "mean": 2.4982704520225525,
+        "std": 0.24484800420760633
+      },
+      "delta_utmos": {
+        "mean": -0.006492532789707184,
+        "median": 0.021442055702209473,
+        "std": 0.13043641300976527,
+        "n_better": 9,
+        "n_tie": 0
+      }
+    },
+    {
+      "scheme": "adaptive_k8_t0.2",
+      "n": 16,
+      "wer": {
+        "mean": 0.07051214847735246,
+        "std": 0.05673350502210681
+      },
+      "delta_wer": {
+        "mean": 0.006162918456036922,
+        "median": 0.0,
+        "std": 0.036515783900587837,
+        "n_better": 3,
+        "n_tie": 10
+      },
+      "cer": {
+        "mean": 0.024008672180576323,
+        "std": 0.04960830645710309
+      },
+      "delta_cer": {
+        "mean": 0.0016243106517357033,
+        "median": 0.0,
+        "std": 0.007224489279253462,
+        "n_better": 2,
+        "n_tie": 11
+      },
+      "utmos": {
+        "mean": 2.497153528034687,
+        "std": 0.282549899761301
+      },
+      "delta_utmos": {
+        "mean": -0.007609456777572632,
+        "median": -0.024831652641296387,
+        "std": 0.11336445362574303,
+        "n_better": 7,
+        "n_tie": 0
+      }
+    },
+    {
+      "scheme": "single_k8_t0.2_s0.1",
+      "n": 16,
+      "wer": {
+        "mean": 0.061583577048781035,
+        "std": 0.03951320318412575
+      },
+      "delta_wer": {
+        "mean": -0.002765652972534508,
+        "median": 0.0,
+        "std": 0.04414575588037729,
+        "n_better": 4,
+        "n_tie": 10
+      },
+      "cer": {
+        "mean": 0.011980370293783871,
+        "std": 0.008136196961945114
+      },
+      "delta_cer": {
+        "mean": -0.010403991235056751,
+        "median": 0.0,
+        "std": 0.04602455401275924,
+        "n_better": 3,
+        "n_tie": 11
+      },
+      "utmos": {
+        "mean": 2.497153528034687,
+        "std": 0.282549899761301
+      },
+      "delta_utmos": {
+        "mean": -0.007609456777572632,
+        "median": -0.024831652641296387,
+        "std": 0.11336445362574303,
+        "n_better": 7,
+        "n_tie": 0
+      }
+    },
+    {
+      "scheme": "adaptive_k8_t0.2_from_target",
+      "n": 16,
+      "wer": {
+        "mean": 0.05164479957951575,
+        "std": 0.051543238402682
+      },
+      "delta_wer": {
+        "mean": -0.012704430441799782,
+        "median": 0.0,
+        "std": 0.037258231154003923,
+        "n_better": 3,
+        "n_tie": 12
+      },
+      "cer": {
+        "mean": 0.010411114398065479,
+        "std": 0.010815354048506457
+      },
+      "delta_cer": {
+        "mean": -0.01197324713077514,
+        "median": 0.0,
+        "std": 0.045238862632552106,
+        "n_better": 3,
+        "n_tie": 12
+      },
+      "utmos": {
+        "mean": 2.559009164571762,
+        "std": 0.31698106701268514
+      },
+      "delta_utmos": {
+        "mean": 0.05424617975950241,
+        "median": 0.04327380657196045,
+        "std": 0.10607165334164789,
+        "n_better": 13,
+        "n_tie": 0
+      }
+    }
+  ],
+  "rows": [
+    {
+      "tag": "r002",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "variance",
+      "utmos": 1.9437023401260376,
+      "cer": 0.020100502512562814,
+      "wer": 0.10810810810810811
+    },
+    {
+      "tag": "r002",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "fixed_k8",
+      "utmos": 1.8474195003509521,
+      "cer": 0.01507537688442211,
+      "wer": 0.08108108108108109
+    },
+    {
+      "tag": "r002",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "adaptive_k8_t0.2",
+      "utmos": 1.9112848043441772,
+      "cer": 0.01507537688442211,
+      "wer": 0.08108108108108109
+    },
+    {
+      "tag": "r002",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "single_k8_t0.2_s0.1",
+      "utmos": 1.9112848043441772,
+      "cer": 0.01507537688442211,
+      "wer": 0.08108108108108109
+    },
+    {
+      "tag": "r002",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "adaptive_k8_t0.2_from_target",
+      "utmos": 1.8269553184509277,
+      "cer": 0.020100502512562814,
+      "wer": 0.10810810810810811
+    },
+    {
+      "tag": "r003",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "variance",
+      "utmos": 2.446570634841919,
+      "cer": 0.0297029702970297,
+      "wer": 0.13333333333333333
+    },
+    {
+      "tag": "r003",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "fixed_k8",
+      "utmos": 2.5754058361053467,
+      "cer": 0.0297029702970297,
+      "wer": 0.13333333333333333
+    },
+    {
+      "tag": "r003",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "adaptive_k8_t0.2",
+      "utmos": 2.390697479248047,
+      "cer": 0.0297029702970297,
+      "wer": 0.13333333333333333
+    },
+    {
+      "tag": "r003",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "single_k8_t0.2_s0.1",
+      "utmos": 2.390697479248047,
+      "cer": 0.0297029702970297,
+      "wer": 0.13333333333333333
+    },
+    {
+      "tag": "r003",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "adaptive_k8_t0.2_from_target",
+      "utmos": 2.4904727935791016,
+      "cer": 0.0297029702970297,
+      "wer": 0.13333333333333333
+    },
+    {
+      "tag": "r006",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "variance",
+      "utmos": 2.5079879760742188,
+      "cer": 0.007220216606498195,
+      "wer": 0.044444444444444446
+    },
+    {
+      "tag": "r006",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "fixed_k8",
+      "utmos": 2.5728635787963867,
+      "cer": 0.007220216606498195,
+      "wer": 0.044444444444444446
+    },
+    {
+      "tag": "r006",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "adaptive_k8_t0.2",
+      "utmos": 2.5437498092651367,
+      "cer": 0.007220216606498195,
+      "wer": 0.044444444444444446
+    },
+    {
+      "tag": "r006",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "single_k8_t0.2_s0.1",
+      "utmos": 2.5437498092651367,
+      "cer": 0.007220216606498195,
+      "wer": 0.044444444444444446
+    },
+    {
+      "tag": "r006",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "adaptive_k8_t0.2_from_target",
+      "utmos": 2.5896706581115723,
+      "cer": 0.007220216606498195,
+      "wer": 0.044444444444444446
+    },
+    {
+      "tag": "r007",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "variance",
+      "utmos": 2.149129629135132,
+      "cer": 0.011627906976744186,
+      "wer": 0.0625
+    },
+    {
+      "tag": "r007",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "fixed_k8",
+      "utmos": 2.175541877746582,
+      "cer": 0.011627906976744186,
+      "wer": 0.0625
+    },
+    {
+      "tag": "r007",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "adaptive_k8_t0.2",
+      "utmos": 2.0781679153442383,
+      "cer": 0.011627906976744186,
+      "wer": 0.0625
+    },
+    {
+      "tag": "r007",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "single_k8_t0.2_s0.1",
+      "utmos": 2.0781679153442383,
+      "cer": 0.011627906976744186,
+      "wer": 0.0625
+    },
+    {
+      "tag": "r007",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "adaptive_k8_t0.2_from_target",
+      "utmos": 2.195793628692627,
+      "cer": 0.011627906976744186,
+      "wer": 0.0625
+    },
+    {
+      "tag": "r008",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "variance",
+      "utmos": 2.707390546798706,
+      "cer": 0.0,
+      "wer": 0.0
+    },
+    {
+      "tag": "r008",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "fixed_k8",
+      "utmos": 2.7066383361816406,
+      "cer": 0.0,
+      "wer": 0.0
+    },
+    {
+      "tag": "r008",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "adaptive_k8_t0.2",
+      "utmos": 2.6901447772979736,
+      "cer": 0.015748031496062992,
+      "wer": 0.09523809523809523
+    },
+    {
+      "tag": "r008",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "single_k8_t0.2_s0.1",
+      "utmos": 2.6901447772979736,
+      "cer": 0.015748031496062992,
+      "wer": 0.09523809523809523
+    },
+    {
+      "tag": "r008",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "adaptive_k8_t0.2_from_target",
+      "utmos": 3.077902317047119,
+      "cer": 0.0,
+      "wer": 0.0
+    },
+    {
+      "tag": "r009",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "variance",
+      "utmos": 2.972944498062134,
+      "cer": 0.0034482758620689655,
+      "wer": 0.044444444444444446
+    },
+    {
+      "tag": "r009",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "fixed_k8",
+      "utmos": 2.7445027828216553,
+      "cer": 0.0034482758620689655,
+      "wer": 0.044444444444444446
+    },
+    {
+      "tag": "r009",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "adaptive_k8_t0.2",
+      "utmos": 3.015178918838501,
+      "cer": 0.0034482758620689655,
+      "wer": 0.044444444444444446
+    },
+    {
+      "tag": "r009",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "single_k8_t0.2_s0.1",
+      "utmos": 3.015178918838501,
+      "cer": 0.0034482758620689655,
+      "wer": 0.044444444444444446
+    },
+    {
+      "tag": "r009",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "adaptive_k8_t0.2_from_target",
+      "utmos": 3.0503599643707275,
+      "cer": 0.0034482758620689655,
+      "wer": 0.044444444444444446
+    },
+    {
+      "tag": "r010",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "variance",
+      "utmos": 2.4103808403015137,
+      "cer": 0.01098901098901099,
+      "wer": 0.03225806451612903
+    },
+    {
+      "tag": "r010",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "fixed_k8",
+      "utmos": 2.344144582748413,
+      "cer": 0.01098901098901099,
+      "wer": 0.03225806451612903
+    },
+    {
+      "tag": "r010",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "adaptive_k8_t0.2",
+      "utmos": 2.358578681945801,
+      "cer": 0.01098901098901099,
+      "wer": 0.03225806451612903
+    },
+    {
+      "tag": "r010",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "single_k8_t0.2_s0.1",
+      "utmos": 2.358578681945801,
+      "cer": 0.01098901098901099,
+      "wer": 0.03225806451612903
+    },
+    {
+      "tag": "r010",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "adaptive_k8_t0.2_from_target",
+      "utmos": 2.404254674911499,
+      "cer": 0.01098901098901099,
+      "wer": 0.03225806451612903
+    },
+    {
+      "tag": "r011",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "variance",
+      "utmos": 2.29426908493042,
+      "cer": 0.021621621621621623,
+      "wer": 0.09090909090909091
+    },
+    {
+      "tag": "r011",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "fixed_k8",
+      "utmos": 2.3107409477233887,
+      "cer": 0.021621621621621623,
+      "wer": 0.09090909090909091
+    },
+    {
+      "tag": "r011",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "adaptive_k8_t0.2",
+      "utmos": 2.329336643218994,
+      "cer": 0.021621621621621623,
+      "wer": 0.09090909090909091
+    },
+    {
+      "tag": "r011",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "single_k8_t0.2_s0.1",
+      "utmos": 2.329336643218994,
+      "cer": 0.021621621621621623,
+      "wer": 0.09090909090909091
+    },
+    {
+      "tag": "r011",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "adaptive_k8_t0.2_from_target",
+      "utmos": 2.3559000492095947,
+      "cer": 0.02702702702702703,
+      "wer": 0.12121212121212122
+    },
+    {
+      "tag": "r012",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "variance",
+      "utmos": 2.596228837966919,
+      "cer": 0.0,
+      "wer": 0.0
+    },
+    {
+      "tag": "r012",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "fixed_k8",
+      "utmos": 2.6351983547210693,
+      "cer": 0.0,
+      "wer": 0.0
+    },
+    {
+      "tag": "r012",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "adaptive_k8_t0.2",
+      "utmos": 2.6137335300445557,
+      "cer": 0.0,
+      "wer": 0.0
+    },
+    {
+      "tag": "r012",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "single_k8_t0.2_s0.1",
+      "utmos": 2.6137335300445557,
+      "cer": 0.0,
+      "wer": 0.0
+    },
+    {
+      "tag": "r012",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "adaptive_k8_t0.2_from_target",
+      "utmos": 2.7655866146087646,
+      "cer": 0.0,
+      "wer": 0.0
+    },
+    {
+      "tag": "r013",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "variance",
+      "utmos": 2.368048667907715,
+      "cer": 0.004629629629629629,
+      "wer": 0.030303030303030304
+    },
+    {
+      "tag": "r013",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "fixed_k8",
+      "utmos": 2.403454542160034,
+      "cer": 0.004629629629629629,
+      "wer": 0.030303030303030304
+    },
+    {
+      "tag": "r013",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "adaptive_k8_t0.2",
+      "utmos": 2.306678295135498,
+      "cer": 0.004629629629629629,
+      "wer": 0.030303030303030304
+    },
+    {
+      "tag": "r013",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "single_k8_t0.2_s0.1",
+      "utmos": 2.306678295135498,
+      "cer": 0.004629629629629629,
+      "wer": 0.030303030303030304
+    },
+    {
+      "tag": "r013",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "adaptive_k8_t0.2_from_target",
+      "utmos": 2.31660532951355,
+      "cer": 0.004629629629629629,
+      "wer": 0.030303030303030304
+    },
+    {
+      "tag": "r014",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "variance",
+      "utmos": 2.6603219509124756,
+      "cer": 0.03319502074688797,
+      "wer": 0.17073170731707318
+    },
+    {
+      "tag": "r014",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "fixed_k8",
+      "utmos": 2.491408109664917,
+      "cer": 0.029045643153526972,
+      "wer": 0.14634146341463414
+    },
+    {
+      "tag": "r014",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "adaptive_k8_t0.2",
+      "utmos": 2.4960408210754395,
+      "cer": 0.02074688796680498,
+      "wer": 0.12195121951219512
+    },
+    {
+      "tag": "r014",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "single_k8_t0.2_s0.1",
+      "utmos": 2.4960408210754395,
+      "cer": 0.02074688796680498,
+      "wer": 0.12195121951219512
+    },
+    {
+      "tag": "r014",
+      "speaker": "2600ca17fe3c025e6ad86b8a16aa47db",
+      "scheme": "adaptive_k8_t0.2_from_target",
+      "utmos": 2.702967405319214,
+      "cer": 0.029045643153526972,
+      "wer": 0.14634146341463414
+    },
+    {
+      "tag": "r015",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "variance",
+      "utmos": 2.7868270874023438,
+      "cer": 0.0,
+      "wer": 0.0
+    },
+    {
+      "tag": "r015",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "fixed_k8",
+      "utmos": 2.5526905059814453,
+      "cer": 0.0,
+      "wer": 0.0
+    },
+    {
+      "tag": "r015",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "adaptive_k8_t0.2",
+      "utmos": 2.70157527923584,
+      "cer": 0.0,
+      "wer": 0.0
+    },
+    {
+      "tag": "r015",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "single_k8_t0.2_s0.1",
+      "utmos": 2.70157527923584,
+      "cer": 0.0,
+      "wer": 0.0
+    },
+    {
+      "tag": "r015",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "adaptive_k8_t0.2_from_target",
+      "utmos": 2.788649082183838,
+      "cer": 0.0,
+      "wer": 0.0
+    },
+    {
+      "tag": "r016",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "variance",
+      "utmos": 2.4765400886535645,
+      "cer": 0.011695906432748537,
+      "wer": 0.10714285714285714
+    },
+    {
+      "tag": "r016",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "fixed_k8",
+      "utmos": 2.7332470417022705,
+      "cer": 0.011695906432748537,
+      "wer": 0.07142857142857142
+    },
+    {
+      "tag": "r016",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "adaptive_k8_t0.2",
+      "utmos": 2.6564648151397705,
+      "cer": 0.011695906432748537,
+      "wer": 0.07142857142857142
+    },
+    {
+      "tag": "r016",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "single_k8_t0.2_s0.1",
+      "utmos": 2.6564648151397705,
+      "cer": 0.011695906432748537,
+      "wer": 0.07142857142857142
+    },
+    {
+      "tag": "r016",
+      "speaker": "b747aca4663787e2567a2cb6dc3f85a6",
+      "scheme": "adaptive_k8_t0.2_from_target",
+      "utmos": 2.505580186843872,
+      "cer": 0.0,
+      "wer": 0.0
+    },
+    {
+      "tag": "r017",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "variance",
+      "utmos": 2.7490081787109375,
+      "cer": 0.007692307692307693,
+      "wer": 0.021739130434782608
+    },
+    {
+      "tag": "r017",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "fixed_k8",
+      "utmos": 2.7090561389923096,
+      "cer": 0.007692307692307693,
+      "wer": 0.021739130434782608
+    },
+    {
+      "tag": "r017",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "adaptive_k8_t0.2",
+      "utmos": 2.5387141704559326,
+      "cer": 0.007692307692307693,
+      "wer": 0.021739130434782608
+    },
+    {
+      "tag": "r017",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "single_k8_t0.2_s0.1",
+      "utmos": 2.5387141704559326,
+      "cer": 0.007692307692307693,
+      "wer": 0.021739130434782608
+    },
+    {
+      "tag": "r017",
+      "speaker": "7bc31a46cf249279a9cff7f66cdfe8a2",
+      "scheme": "adaptive_k8_t0.2_from_target",
+      "utmos": 2.7657902240753174,
+      "cer": 0.007692307692307693,
+      "wer": 0.021739130434782608
+    },
+    {
+      "tag": "r024",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "variance",
+      "utmos": 2.3170533180236816,
+      "cer": 0.19622641509433963,
+      "wer": 0.1836734693877551
+    },
+    {
+      "tag": "r024",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "fixed_k8",
+      "utmos": 2.4244232177734375,
+      "cer": 0.01509433962264151,
+      "wer": 0.08163265306122448
+    },
+    {
+      "tag": "r024",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "adaptive_k8_t0.2",
+      "utmos": 2.3983259201049805,
+      "cer": 0.20754716981132076,
+      "wer": 0.22448979591836735
+    },
+    {
+      "tag": "r024",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "single_k8_t0.2_s0.1",
+      "utmos": 2.3983259201049805,
+      "cer": 0.01509433962264151,
+      "wer": 0.08163265306122448
+    },
+    {
+      "tag": "r024",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "adaptive_k8_t0.2_from_target",
+      "utmos": 2.417351722717285,
+      "cer": 0.01509433962264151,
+      "wer": 0.08163265306122448
+    },
+    {
+      "tag": "r027",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "variance",
+      "utmos": 2.6898040771484375,
+      "cer": 0.0,
+      "wer": 0.0
+    },
+    {
+      "tag": "r027",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "fixed_k8",
+      "utmos": 2.745591878890991,
+      "cer": 0.01639344262295082,
+      "wer": 0.07407407407407407
+    },
+    {
+      "tag": "r027",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "adaptive_k8_t0.2",
+      "utmos": 2.9257845878601074,
+      "cer": 0.01639344262295082,
+      "wer": 0.07407407407407407
+    },
+    {
+      "tag": "r027",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "single_k8_t0.2_s0.1",
+      "utmos": 2.9257845878601074,
+      "cer": 0.01639344262295082,
+      "wer": 0.07407407407407407
+    },
+    {
+      "tag": "r027",
+      "speaker": "cceaafee3378f6c5fed5f0fce8721ef9",
+      "scheme": "adaptive_k8_t0.2_from_target",
+      "utmos": 2.6903066635131836,
+      "cer": 0.0,
+      "wer": 0.0
+    }
+  ]
+}
