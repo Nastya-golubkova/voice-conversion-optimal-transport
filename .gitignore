@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*.log
+.ipynb_checkpoints/
+
+# Local task notes, not part of the repository.
+dd.md
+
+# Downloaded corpora and archives. Poetry samples already tracked under data/ stay tracked.
+data/librispeech/
+
+# Fine-tune caches, full training states, and pipeline logs.
+analysis/experiments/hifigan_finetune_librispeech/cache/
+analysis/experiments/hifigan_finetune_librispeech/run/
+analysis/experiments/hifigan_finetune_librispeech/run_960h/
+analysis/experiments/hifigan_finetune_librispeech/run_pilot/
+analysis/experiments/hifigan_finetune_librispeech/*.log
+analysis/experiments/hifigan_finetune_librispeech/evaluation/*.log

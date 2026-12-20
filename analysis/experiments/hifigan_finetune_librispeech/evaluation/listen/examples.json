@@ -1,0 +1,34 @@
+[
+  {
+    "folder": "analysis/experiments/hifigan_finetune_librispeech/evaluation/listen/01_utmos_up",
+    "src": "8230-279154-0006",
+    "target_ref": "8555-284447-0000",
+    "src_speaker": "8230",
+    "tgt_speaker": "8555",
+    "text": "the behaviourist who attempts to make psychology a record of behaviour has to trust his memory in making the record"
+  },
+  {
+    "folder": "analysis/experiments/hifigan_finetune_librispeech/evaluation/listen/02_utmos_up",
+    "src": "2094-142345-0024",
+    "target_ref": "2961-960-0001",
+    "src_speaker": "2094",
+    "tgt_speaker": "2961",
+    "text": "munny my iron s twite told pease put it down to warm"
+  },
+  {
+    "folder": "analysis/experiments/hifigan_finetune_librispeech/evaluation/listen/03_typical",
+    "src": "5142-33396-0031",
+    "target_ref": "5683-32865-0004",
+    "src_speaker": "5142",
+    "tgt_speaker": "5683",
+    "text": "they set up a crane over the fire and hung the pot upon it and we sat and watched it boil while we joked at last the supper began"
+  },
+  {
+    "folder": "analysis/experiments/hifigan_finetune_librispeech/evaluation/listen/04_utmos_down",
+    "src": "1580-141083-0000",
+    "target_ref": "2094-142345-0001",
+    "src_speaker": "1580",
+    "tgt_speaker": "2094",
+    "text": "i will endeavour in my statement to avoid such terms as would serve to limit the events to any particular place or give a clue as to the people concerned"
+  }
+]

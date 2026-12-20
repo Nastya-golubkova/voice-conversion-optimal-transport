@@ -1,0 +1,52 @@
+[
+  {
+    "folder": "analysis/experiments/hifigan_finetune_librispeech/evaluation/cherry_pick/01_8230-279154-0006_to_8555",
+    "src": "8230-279154-0006",
+    "ref": "8555-284447-0000",
+    "src_speaker": "8230",
+    "tgt_speaker": "8555",
+    "text": "the behaviourist who attempts to make psychology a record of behaviour has to trust his memory in making the record",
+    "utmos_ordinary": 3.77,
+    "utmos_finetuned": 4.33
+  },
+  {
+    "folder": "analysis/experiments/hifigan_finetune_librispeech/evaluation/cherry_pick/02_2094-142345-0021_to_2830",
+    "src": "2094-142345-0021",
+    "ref": "2830-3979-0000",
+    "src_speaker": "2094",
+    "tgt_speaker": "2830",
+    "text": "that s the way with you that s the road you d all like to go headlongs to ruin",
+    "utmos_ordinary": 3.48,
+    "utmos_finetuned": 3.97
+  },
+  {
+    "folder": "analysis/experiments/hifigan_finetune_librispeech/evaluation/cherry_pick/03_2830-3979-0003_to_3575",
+    "src": "2830-3979-0003",
+    "ref": "3575-170457-0000",
+    "src_speaker": "2830",
+    "tgt_speaker": "3575",
+    "text": "the undertaking which seemed so attractive when viewed as a literary task proved a most difficult one and at times became oppressive",
+    "utmos_ordinary": 3.72,
+    "utmos_finetuned": 4.15
+  },
+  {
+    "folder": "analysis/experiments/hifigan_finetune_librispeech/evaluation/cherry_pick/04_4507-16021-0024_to_4970",
+    "src": "4507-16021-0024",
+    "ref": "4970-29093-0007",
+    "src_speaker": "4507",
+    "tgt_speaker": "4970",
+    "text": "algebra medicine botany have each their slang",
+    "utmos_ordinary": 3.67,
+    "utmos_finetuned": 4.05
+  },
+  {
+    "folder": "analysis/experiments/hifigan_finetune_librispeech/evaluation/cherry_pick/05_2300-131720-0000_to_2830",
+    "src": "2300-131720-0000",
+    "ref": "2830-3979-0000",
+    "src_speaker": "2300",
+    "tgt_speaker": "2830",
+    "text": "the paris plant like that at the crystal palace was a temporary exhibit",
+    "utmos_ordinary": 3.85,
+    "utmos_finetuned": 4.22
+  }
+]
